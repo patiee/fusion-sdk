@@ -40,5 +40,8 @@ export const CHAIN_TO_WRAPPER = {
     ),
     [NetworkEnum.UNICHAIN]: new Address(
         '0x4200000000000000000000000000000000000006'
+    ),
+    [NetworkEnum.OSMOSIS]: new Address(
+        '0x0000000000000000000000000000000000000000'
     )
 }

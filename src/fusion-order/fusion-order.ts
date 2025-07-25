@@ -358,11 +358,11 @@ export class FusionOrder {
         return this.inner.build()
     }
 
-    public getOrderHash(chainId: number): string {
+    public getOrderHash(chainId: string): string {
         return this.inner.getOrderHash(chainId)
     }
 
-    public getTypedData(chainId: number): EIP712TypedData {
+    public getTypedData(chainId: string): EIP712TypedData {
         return this.inner.getTypedData(chainId)
     }
 
