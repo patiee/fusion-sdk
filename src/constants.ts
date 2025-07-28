@@ -14,7 +14,8 @@ export enum NetworkEnum {
     LINEA = '59144',
     SONIC = '146',
     UNICHAIN = '130',
-    OSMOSIS = 'osmo-test-5'
+    OSMOSIS = 'osmo-test-5',
+    DOGECOIN = '568'
 }
 
 export const ONE_INCH_LIMIT_ORDER_V4 =

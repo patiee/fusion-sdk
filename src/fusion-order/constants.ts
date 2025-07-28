@@ -43,5 +43,8 @@ export const CHAIN_TO_WRAPPER = {
     ),
     [NetworkEnum.OSMOSIS]: new Address(
         '0x0000000000000000000000000000000000000000'
+    ),
+    [NetworkEnum.DOGECOIN]: new Address(
+        '0x0000000000000000000000000000000000000000'
     )
 }
